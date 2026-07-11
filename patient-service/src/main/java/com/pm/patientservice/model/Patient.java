@@ -25,8 +25,18 @@ public class Patient {
     private LocalDate dateOfBirth;
 
     @NotNull
+    @Column(name = "registered_date")
     private LocalDate registerDate;
 
+    private  String address;
+
+    public String getAddress() {
+        return address;
+    }
+
+    public void setAddress(String address) {
+        this.address = address;
+    }
 
     public UUID getId() {
         return id;
