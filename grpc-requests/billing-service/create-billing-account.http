@@ -1,7 +1,25 @@
+##GRPC localhost:9001/billing.BillingService/CreateBillingAccount
+##Proto: src/main/proto/billing_service.proto
+##
+##{
+##  "accountId": "12345",
+##  "status": "ACTIVE"
+##}
+#
+#GRPC localhost:9001/com.pm.billingservice.grpc.BillingService/CreateBillingAccount
+#Proto: src/main/proto/billing_service.proto
+#
+#{
+#"patientId": "12345",
+#"name": "Test Patient",
+#"email": "test@example.com"
+#}
+
 GRPC localhost:9001/BillingService/CreateBillingAccount
+//Proto: src/main/proto/billing_service.proto
 
 {
-  "patientId": "12333",
-  "name" : "John Doe",
-  "email" : "john.doe@example.com"
+  "patientId": "12345",
+  "name": "Test Patient",
+  "email": "test@example.com"
 }

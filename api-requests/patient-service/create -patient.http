@@ -3,9 +3,9 @@ POST http://localhost:4000/patients
 Content-Type: application/json
 
 {
-  "name": "John Doe",
-  "email": "abc@gmail.com",
-  "address": "123 main street",
+  "name": "Naman Kumar checker kafka",
+  "email": "nitnamankafka@gmail.com",
+  "address": "Darbhanga ",
   "dateOfBirth": "2008-11-05",
   "registeredDate": "2026-07-12"
 }
